@@ -27,6 +27,8 @@ h1 {
 .wrap{
     z-index: 3;
     padding-left: 30vh;
+    width: 500px;
+    height: 350px;
 }
 
 .wrap textarea{
@@ -94,7 +96,7 @@ left: 50%;
 top: 30vh;
 translate: -50% -50%;
 border-radius: 50%;
-background: linear-gradient(to right, aquamarine, mediumpurple);
+background: linear-gradient(to right, rgb(249, 61, 149), rgb(242, 236, 62));
 animation: rotate 20s infinite;
 opacity: 0.8;
 }
